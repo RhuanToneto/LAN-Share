@@ -1,0 +1,56 @@
+body {
+	background: var(--bs-body-bg);
+	font-size: 120%;
+}
+
+
+#status {
+	white-space: normal;
+}
+
+
+table td {
+	vertical-align: middle;
+}
+
+
+#uploadProgressWrap {
+	height: 2.50rem;
+}
+
+
+#uploadProgressBar {
+	font-weight: 600;
+	font-size: 1.50rem;
+}
+
+
+.drop-overlay {
+	position: fixed;
+	inset: 0;
+	z-index: 1050;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	background: rgba(0, 0, 0, 0.35);
+}
+
+
+.drop-overlay-content {
+	width: min(560px, calc(100vw - 2rem));
+	text-align: center;
+	background: var(--bs-body-bg);
+	color: var(--bs-body-color);
+	border: 2px dashed var(--bs-primary);
+	border-radius: 0.75rem;
+	padding: 1.75rem 2.25rem;
+	font-weight: 600;
+}
+
+
+.btn-download:hover,
+.btn-download:focus-visible {
+	background-color: var(--bs-success);
+	border-color: var(--bs-success);
+	color: var(--bs-white);
+}
